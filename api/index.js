@@ -128,7 +128,7 @@ th{background:#eee}
 <h2>What Is the Definitive Answer?</h2>
 <p>For the cubic meter: one cubic meter is the volume of a 1-meter cube, it holds 1,000 litres, 35.31 cubic feet, and 264.17 US gallons, and its volume is length times width times height in metres. For the cubic inch: the definitive answer is 0.016387 litres per cubic inch. The answer is a conversion fact, not an estimate, and the exact value is 0.016387064 litres per cubic inch.</p>
 
-<p>More from Geometry Formulas: our formula guides on Supabase and Supabase Edge Functions.</p>
+<p>More from Geometry Formulas: our formula guide on <a href="https://cloud-stack-railway-production.up.railway.app/geometry/">Railway</a>.</p>
 </body>
 </html>
 `;
